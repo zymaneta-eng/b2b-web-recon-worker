@@ -1,21 +1,21 @@
 # Screenshots
 
-### підсумок тестів
+### Automated Test Suite Summary (`pytest -q`)
 
-![підсумок тестів](01_tests.png)
+![Automated pytest suite output: 39 tests passing](01_tests.png)
 
-### виклик API на підготовлених демо-даних і відповідь
+### FastAPI Crawl Execution (`POST /v1/recon/crawl` on Offline `.example` Fixture)
 
-![виклик API на підготовлених демо-даних і відповідь](03_api_call1_post-v1-recon-crawl.png)
+![FastAPI POST /v1/recon/crawl execution on synthetic .example targets returning 3 validated B2B records and 1 robots.txt DLQ quarantine](03_api_call1_post-v1-recon-crawl.png)
 
-### виклик API на підготовлених демо-даних і відповідь
+### FastAPI Snappy Parquet Export (`POST /v1/recon/parquet/export`)
 
-![виклик API на підготовлених демо-даних і відповідь](03_api_call2_post-v1-recon-parquet-export.png)
+![FastAPI POST /v1/recon/parquet/export response confirming Snappy Parquet export of 3 B2B records](03_api_call2_post-v1-recon-parquet-export.png)
 
-### документація API
+### FastAPI OpenAPI 3.1 Interactive Documentation (`/docs`)
 
-![документація API](03_api_docs.png)
+![FastAPI OpenAPI 3.1 interactive documentation (/docs) showing all REST, DLQ, Parquet export, and SSE streaming endpoints](03_api_docs.png)
 
-### довідка CLI
+### Typer & Rich CLI Help (`--help`)
 
-![довідка CLI](04_cli_1.png)
+![Typer and Rich CLI help output listing crawl, inspect, dlq, export, and serve commands](04_cli_1.png)
